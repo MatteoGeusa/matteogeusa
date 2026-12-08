@@ -1,15 +1,17 @@
-### Hi there! I'm Matteo👋
+### Hi there! I'm Matteo 👋
 
-I'm a **Computer Science student** at **Sapienza University of Rome**.
+I'm a **Database Administrator** at **Nimis Consulting** in Rome, with a degree in **Computer Science** from **Sapienza University of Rome**.
 I have a strong interest in databases, networks, software development, and web apps.
 
-⬇️Check my personal portfolio⬇️
-- **🔗 [geusasystems.it](https://geusasystems.it)**
-
-
-
+⬇️ Check my personal portfolio ⬇️
+- **🔗 [matteogeusa.it](https://matteogeusa.it)**
 
 ### 🛠️ Languages and Tools
+
+![Oracle](https://img.shields.io/badge/oracle-%23F80000.svg?style=for-the-badge)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/linux-%23222222.svg?style=for-the-badge&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -21,14 +23,11 @@ I have a strong interest in databases, networks, software development, and web a
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-### 🔭 I’m currently working on ...
-- My university projects at Sapienza (Rome).
+### 🔭 I'm currently working on ...
+- Growing as a DBA, with a focus on Oracle Database.
 
 ### 📫 How to reach me
-- 💼 [Telegram](https://t.me/matteogeusa)
-
-
+- 💬 [Telegram](https://t.me/matteogeusa)
